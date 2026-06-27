@@ -23,7 +23,7 @@ makedepends=(
     'gettext'
 )
 source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/v${pkgver}.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('9b9951f23b3ef8b77cae9bd54203f18751803c1004cc89d45a05dd32dbbcdcef')
 options=('!emptydirs')
 
 build() {
