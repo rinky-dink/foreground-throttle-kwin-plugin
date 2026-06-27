@@ -61,13 +61,11 @@ kwin_wayland --replace &
 
 ## Настройка
 
-**System Settings → Desktop Effects → Foreground Throttle**, или напрямую:
-```bash
-kcmshell6 kcm_foreground_throttle
-```
+**System Settings → Desktop Effects → Foreground Throttle → кнопка Settings**.
 
 - **Лимит CPU**: процент одного ядра для фоновых игр (1–100%)
 - **Задержка перед троттлингом**: через сколько секунд после ухода в фон применять лимит
+- **Распределять на все ядра**: умножает лимит на количество ядер CPU
 
 ## Лицензия
 

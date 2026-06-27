@@ -105,6 +105,10 @@ if(BUILD_KCM)
     install(TARGETS kcm_foreground_throttle
         DESTINATION /usr/lib/qt6/plugins/kwin/effects/configs
     )
+
+    install(FILES src/kcm_foreground_throttle.json
+        DESTINATION /usr/lib/qt6/plugins/kf6/kcm
+    )
 endif()
 
 # ------------------------------------------------------------------
