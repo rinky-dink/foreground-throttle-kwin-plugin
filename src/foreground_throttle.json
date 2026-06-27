@@ -1,0 +1,25 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "RomanLeo158@gmail.com",
+                "Name": "rinky-dink"
+            }
+        ],
+        "Category": "System",
+        "Description": "Throttle CPU usage of background game windows via cgroups",
+        "Description[ru]": "Ограничение CPU фоновых игр через cgroups",
+        "EnabledByDefault": false,
+        "Icon": "globe",
+        "License": "MIT",
+        "Name": "Foreground Throttle",
+        "Name[ru]": "Ограничение фоновых игр",
+        "Version": "1.1",
+        "Website": "https://github.com/rinky-dink/foreground-throttle-kwin-plugin"
+    },
+    "KWin": {
+        "EnabledByDefault": false
+    },
+    "X-KDE-ConfigModule": "kcm_foreground_throttle",
+    "X-KDE-ParentComponents": ["foreground_throttle"]
+}

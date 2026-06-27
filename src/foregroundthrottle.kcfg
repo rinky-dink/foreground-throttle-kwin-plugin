@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name="foregroundthrottlerc"/>
+  <group name="General">
+    <entry name="CpuPercent" type="Int">
+      <label>CPU limit for background game in percent (1-100)</label>
+      <default>70</default>
+      <min>1</min>
+      <max>100</max>
+    </entry>
+    <entry name="ThrottleDelay" type="Int">
+      <label>Delay in seconds before throttling the background game</label>
+      <default>60</default>
+      <min>0</min>
+      <max>3600</max>
+    </entry>
+    <entry name="ScaleToAllCores" type="Bool">
+      <label>Distribute limit across all CPU cores instead of one</label>
+      <default>false</default>
+    </entry>
+  </group>
+</kcfg>

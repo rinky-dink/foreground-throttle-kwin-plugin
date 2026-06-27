@@ -1,0 +1,25 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "RomanLeo158@gmail.com",
+                "Name": "rinky-dink"
+            }
+        ],
+        "Category": "System Settings",
+        "Description": "Configure CPU throttling for background game windows",
+        "Description[ru]": "Настройка ограничения CPU для фоновых игр",
+        "Icon": "globe",
+        "Id": "kcm_foreground_throttle",
+        "License": "MIT",
+        "Name": "Foreground Throttle",
+        "Name[ru]": "Ограничение фоновых игр",
+        "Version": "1.1",
+        "Website": "https://github.com/rinky-dink/foreground-throttle-kwin-plugin"
+    },
+    "KCM": {
+        "KWin": {
+            "EnabledByDefault": false
+        }
+    }
+}
